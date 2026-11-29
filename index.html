@@ -63,6 +63,23 @@
         .intro h1 {
             margin-top: 0;
         }
+        .navbar {
+            display: flex;
+            gap: 30px;
+            margin-top: 25px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+            flex-wrap: wrap;
+        }
+        .navbar a {
+            color: #0645ad;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .navbar a:hover {
+            text-decoration: underline;
+        }
     </style>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -76,12 +93,12 @@
         </div>
     </div>
     <div class="container">
-        <p>
-            <a href="math.html">Math</a> |
-            <a href="physics.html">Physics</a> |
-            <a href="computer-science.html">Computer Science</a> |
+        <nav class="navbar">
+            <a href="math.html">Math</a>
+            <a href="physics.html">Physics</a>
+            <a href="computer-science.html">Computer Science</a>
             <a href="CV.pdf">CV</a>
-        </p>
+        </nav>
     </div>
 
     <div class="card">
